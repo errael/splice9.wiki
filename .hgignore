@@ -1,0 +1,23 @@
+syntax: glob
+
+*~
+*.sw[pmno]
+*.orig
+*.orig.*
+*.rej
+tags
+
+*.pyc
+
+
+tests/one
+tests/two
+tests/original
+tests/result
+tests/*.err
+site/index.html
+site/build
+
+syntax: rootglob
+SAVE
+SAVE-py
