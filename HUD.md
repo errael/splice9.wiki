@@ -6,7 +6,7 @@ This page describes capability/status available in the `Splice9 HUD` that is not
 
 Here is the left part of the `HUD` which illustrates additional status.
 
-![The HUD](https://github.com/errael/splice9/images/HUD-only-partial.png)
+![The HUD](https://github.com/errael/splice9/blob/main/images/HUD-only-partial.png)
 
 Much of the `Splice9 HUD` is active. The active items are in `bold`. When the cursor moves over an active command it is highlighted. `n: next conflict` in the image shows this highlighting. When an active command is highlighted, press the mouse button to execute the command. Note that there are keyboard shortcuts for all the commands.
 
